@@ -1,0 +1,5 @@
+{
+  "name": "BillingFlow User Panel",
+  "description": "A comprehensive billing and subscription management dashboard featuring provider lists, payment history, subscription plans, and account settings.",
+  "requestFramePermissions": []
+}
